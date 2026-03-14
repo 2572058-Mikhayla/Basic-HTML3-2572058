@@ -1,0 +1,98 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Impact&display=swap");
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#1c1c1c;
+    color:white;
+    font-family:Impact, "Arial Narrow Bold", sans-serif;
+}
+
+/* HEADER */
+header{
+    background:#2e0a0a;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    color:#ffcc00;
+    font-size:40px;
+}
+
+header p{
+    color:#bbbbbb;
+    font-size:18px;
+}
+
+/* MAIN */
+main{
+    padding:30px;
+}
+
+h2{
+    color:white;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#ffcc00;
+    margin-top:30px;
+}
+
+/* TABLE */
+.movie-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+.movie-table th{
+    background:#8b0000;
+    color:white;
+    text-align:center;
+    padding:12px;
+}
+
+.movie-table td{
+    border:1px solid #555555;
+    padding:12px 20px;
+    text-align:left;
+}
+
+/* hover baris */
+.movie-table tr:hover{
+    background:#3d0000;
+}
+
+/* LINK TRAILER */
+.movie-table a{
+    color:#ffcc00;
+    text-decoration:none;
+}
+
+.movie-table a:hover{
+    color:#ff4444;
+}
+
+.movie-table a:active{
+    color:white;
+}
+
+/* SNACK LIST */
+.snack{
+    color:#ffcc00;
+    margin-top:10px;
+    margin-left:20px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    margin-top:30px;
+    color:#666666;
+}

@@ -1,0 +1,70 @@
+@import
+url("https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap");
+@import
+url("https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap");
+
+* {
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+
+
+
+.body{
+    background-color: #c6ddb3;
+}
+
+.solid{
+    border-style: none;
+    width: 30%;
+    height: 80px;
+    background-color: #ffde1d;
+    border-color: #ffde1d;
+    align-content: center;
+    margin:auto;
+    font-family: 'rubik dirt',cursive;
+    font-size: 40px;
+    color:#239b46
+
+}
+
+.solid2{
+    border-style: none;
+    width: 30%;
+    height: 500px;
+    background-color: white;
+    margin:auto;
+}
+
+.solid3{
+    border: 2px solid #239b46;
+    border-radius: 20px;
+    padding: 5px;
+    width: 100%;
+    height: 50px;
+    background-color: #239b46;
+    border-color: #239b46;
+    margin: auto;
+    color:white;
+    
+}
+
+.so3{
+    font-family: 'Quicksand',cursive;
+}
+
+.table-nutrisi{
+    width: 100%;
+    text-align: left;
+}
+
+.bold1{
+    font-family: 'poppins',cursive ;
+    color:#239b46
+}
+.so3{
+    font-family: sans-serif;
+    color: #239b46;
+}
+
